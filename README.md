@@ -12,6 +12,18 @@
 
 Timelapse captures the passage of time with your phone: timelapse, hyperlapse, slow motion, long exposure, night lapse and star trails, up to 4K, with screen-off capture, projects and re-rendering. Everything stays on the phone. No internet permission.
 
+### Modes
+
+- **Timelapse and hyperlapse:** From a tripod or on the move.
+- **Slow motion:** High frame rates where your phone supports them.
+- **Long exposure, night lapse, star trails:** Stacking for smooth water, clouds and lights.
+
+### Projects
+
+- **Screen-off capture:** Long recordings keep going.
+- **Long-term projects:** Line up repeat visits to the same spot.
+- **Edit and re-render:** Change speed and output without reshooting.
+
 ## Download the Timelapse APK
 
 - **Official download:** [torusapps.com/timelapse](https://torusapps.com/timelapse/), with the app's screens, release notes and privacy X-ray.
