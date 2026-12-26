@@ -1,7 +1,6 @@
-Timelapse 1.0.6
+## Timelapse 1.0.7
 
-New
-- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
-- Timelapse follows your phone's language, or pick one in Settings > Language.
+- Stacked pictures work on phones that give an app little memory, at a slightly smaller size
+- Backups can be picked in file apps that don't label them as zip files
 
-Nothing else has changed. Install over your current Timelapse to keep everything.
+Installs over the earlier version and keeps everything.
